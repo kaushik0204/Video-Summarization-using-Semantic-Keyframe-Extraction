@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the associated IEEE conference paper."
+title: "Video Summarization using Semantic Keyframe Extraction"
+authors:
+  - family-names: Praneeth
+    given-names: P. V.
+  - family-names: Reddy
+    given-names: Alamuri Maruthi Kaushik
+  - family-names: Vardhanu
+    given-names: Kona Harsha
+  - family-names: Yadav
+    given-names: Deepak K
+  - family-names: Neelima
+    given-names: N.
+  - family-names: Varghese
+    given-names: Glace T.
+doi: 10.1109/ICUIS67429.2025.11380604
+year: 2025
